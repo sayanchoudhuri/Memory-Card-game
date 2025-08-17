@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1 class="game-title">🧠 Memory Game</h1>
+            
+            <div class="game-stats">
+                <div class="stat">
+                    <span class="stat-value" id="moves">0</span>
+                    <span class="stat-label">Moves</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value" id="time">00:00</span>
+                    <span class="stat-label">Time</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value" id="pairs">0/8</span>
+                    <span class="stat-label">Pairs</span>
+                </div>
+            </div>
+
+            <div class="difficulty-selector">
+                <button class="difficulty-btn active" data-difficulty="easy">Easy (4×4)</button>
+                <button class="difficulty-btn" data-difficulty="medium">Medium (4×4)</button>
+                <button class="difficulty-btn" data-difficulty="hard">Hard (6×6)</button>
+            </div>
+        </div>
+
+        <div class="game-board easy" id="gameBoard"></div>
+
+        <div class="controls">
+            <button class="restart-btn" onclick="restartGame()">🔄 New Game</button>
+            <button class="restart-btn reset-btn" onclick="resetTimer()">🔄 Reset & New Match</button>
+        </div>
+    </div>
+
+    <div class="victory-message" id="victoryMessage">
+        <div class="victory-content">
+            <div class="victory-title">🎉 Congratulations!</div>
+            <div class="victory-stats" id="victoryStats"></div>
+            <button class="play-again-btn" onclick="playAgain()">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
